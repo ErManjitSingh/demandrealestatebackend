@@ -131,6 +131,10 @@ export function ProjectForm({ id, onCancel, onSaved }) {
           <input type="number" min="0" value={form.bhk} onChange={(event) => setField("bhk", event.target.value)} />
         </label>
         <label>
+          Price per sq.ft.
+          <input type="number" min="0" value={form.pricePerSqft} onChange={(event) => setField("pricePerSqft", event.target.value)} />
+        </label>
+        <label>
           Ready in months
           <input type="number" min="0" value={form.readyInMonths} onChange={(event) => setField("readyInMonths", event.target.value)} />
         </label>

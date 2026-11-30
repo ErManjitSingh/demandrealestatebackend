@@ -86,6 +86,10 @@ export function ProjectDetail({ id, onBack, onEdit, onDeleted }) {
           <dd>{project.bhk ?? "—"}</dd>
         </div>
         <div>
+          <dt>Price per sq.ft.</dt>
+          <dd>{project.pricePerSqft ?? "—"}</dd>
+        </div>
+        <div>
           <dt>Ready in</dt>
           <dd>{project.readyInMonths != null ? `${project.readyInMonths} months` : "—"}</dd>
         </div>
